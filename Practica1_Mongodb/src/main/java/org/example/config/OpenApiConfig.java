@@ -15,7 +15,6 @@ public class OpenApiConfig {
     @Value("${spring.application.name:nome}")
     private String appName;
 
-    //http://localhost:8080/swagger-ui/swagger-ui/index.html
     @Bean
     public OpenAPI customOpenAPI() {
 
